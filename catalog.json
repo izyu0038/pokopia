@@ -8,12 +8,13 @@
       "name_en": "Small log",
       "category": "material",
       "sources": [
-        "https://gamewith.jp/pocoapokemon/547143",
-        "https://www.serebii.net/pokemonpokopia/crafting.shtml"
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
       ],
       "version": null,
       "dlc": null,
-      "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
     },
     {
       "id": "item-log-chair",
@@ -28,6 +29,593 @@
       "version": null,
       "dlc": null,
       "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+    },
+    {
+      "id": "mat-lumber",
+      "status": "verified",
+      "name_ja": "ざいもく",
+      "name_en": "Lumber",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-stone",
+      "status": "verified",
+      "name_ja": "いし",
+      "name_en": "Stone",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-metal",
+      "status": "verified",
+      "name_ja": "ポケメタル",
+      "name_en": "Pokémetal",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-twine",
+      "status": "verified",
+      "name_ja": "いとくず",
+      "name_en": "Twine",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-fluff",
+      "status": "verified",
+      "name_ja": "わた",
+      "name_en": "Fluff",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-leaf",
+      "status": "verified",
+      "name_ja": "はっぱ",
+      "name_en": "Leaf",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-iron",
+      "status": "verified",
+      "name_ja": "てつののべぼう",
+      "name_en": "Iron ingot",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-gold",
+      "status": "verified",
+      "name_ja": "きんののべぼう",
+      "name_en": "Gold ingot",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-glass",
+      "status": "verified",
+      "name_ja": "ガラス",
+      "name_en": "Glass",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "mat-limestone",
+      "status": "verified",
+      "name_ja": "せっかいせき",
+      "name_en": "Limestone",
+      "category": "material",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-storage",
+      "status": "verified",
+      "name_ja": "しゅうのうボックス",
+      "name_en": "Storage Box",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-wall-storage",
+      "status": "verified",
+      "name_ja": "カベしゅうのうボックス",
+      "name_en": "Wall storage box",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-big-storage",
+      "status": "verified",
+      "name_ja": "ビッグしゅうのうボックス",
+      "name_en": "Big Storage Box",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-chest",
+      "status": "verified",
+      "name_ja": "ナチュラルなチェスト",
+      "name_en": "Plain chest",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-cabinet",
+      "status": "verified",
+      "name_ja": "オフィスのキャビネット",
+      "name_en": "Office cabinet",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-fridge",
+      "status": "verified",
+      "name_ja": "ゲーミングれいぞうこ",
+      "name_en": "Gaming fridge",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-straw-table",
+      "status": "verified",
+      "name_ja": "ほしくさのテーブル",
+      "name_en": "Straw table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-log-table",
+      "status": "verified",
+      "name_ja": "まるたのテーブル",
+      "name_en": "Log table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-side-table",
+      "status": "verified",
+      "name_ja": "サイドテーブル",
+      "name_en": "Side table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-wood-table",
+      "status": "verified",
+      "name_ja": "木のテーブル",
+      "name_en": "Wooden table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-counter",
+      "status": "verified",
+      "name_ja": "カウンターのだい",
+      "name_en": "Counter",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-stone-table",
+      "status": "verified",
+      "name_ja": "いしのテーブル",
+      "name_en": "Stone table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-luxury-table",
+      "status": "verified",
+      "name_ja": "ゴージャスなテーブル",
+      "name_en": "Luxury table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-office-table",
+      "status": "verified",
+      "name_ja": "オフィスのテーブル",
+      "name_en": "Office table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-straw-stool",
+      "status": "verified",
+      "name_ja": "ほしくさのこしかけ",
+      "name_en": "Straw stool",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-cushion",
+      "status": "verified",
+      "name_ja": "シンプルなクッション",
+      "name_en": "Simple cushion",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "dimensions": null,
+      "colors": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-ball-chest",
+      "status": "verified",
+      "name_ja": "モンスターボールチェスト",
+      "name_en": "Poké Ball Chest",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-plain-closet",
+      "status": "verified",
+      "name_ja": "ナチュラルなクローゼット",
+      "name_en": "Plain closet",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-office-locker",
+      "status": "verified",
+      "name_ja": "オフィスのロッカー",
+      "name_en": "Office locker",
+      "category": "furniture",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-wall-table",
+      "status": "verified",
+      "name_ja": "カベつけテーブル",
+      "name_en": "Wall-mounted table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-center-counter",
+      "status": "verified",
+      "name_ja": "ポケセンのカウンター",
+      "name_en": "Pokémon Center counter",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-kitchen-table",
+      "status": "verified",
+      "name_ja": "キッチンテーブル",
+      "name_en": "Kitchen table",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-push-cart",
+      "status": "verified",
+      "name_ja": "ワゴン",
+      "name_en": "Push cart",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-exhibition-stand",
+      "status": "verified",
+      "name_ja": "てんじだい",
+      "name_en": "Exhibition stand",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-plain-stand",
+      "status": "verified",
+      "name_ja": "ナチュラルなだい",
+      "name_en": "Plain stand",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-iron-stand",
+      "status": "verified",
+      "name_ja": "てつのだい",
+      "name_en": "Iron Stand",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "item-plain-stool",
+      "status": "verified",
+      "name_ja": "ナチュラルなこしかけ",
+      "name_en": "Plain stool",
+      "category": "furniture",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
     }
   ],
   "recipes": [
@@ -50,6 +638,633 @@
       "version": null,
       "dlc": null,
       "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-storage",
+      "status": "verified",
+      "output_item_id": "item-storage",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-wall-storage",
+      "status": "verified",
+      "output_item_id": "item-wall-storage",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 2
+        }
+      ],
+      "unlock": "日替わりショップ・水面のキラキラ",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-big-storage",
+      "status": "verified",
+      "output_item_id": "item-big-storage",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 3
+        }
+      ],
+      "unlock": "図鑑30匹登録報酬",
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-chest",
+      "status": "verified",
+      "output_item_id": "item-chest",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-twine",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-cabinet",
+      "status": "verified",
+      "output_item_id": "item-cabinet",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-fridge",
+      "status": "verified",
+      "output_item_id": "item-fridge",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-gold",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-glass",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-straw-table",
+      "status": "verified",
+      "output_item_id": "item-straw-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-leaf",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-stone",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-log-table",
+      "status": "verified",
+      "output_item_id": "item-log-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-log",
+          "quantity": 1
+        }
+      ],
+      "unlock": "ストーリーでクラフト台解放時",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-side-table",
+      "status": "verified",
+      "output_item_id": "item-side-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-stone",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-iron",
+          "quantity": 1
+        }
+      ],
+      "unlock": "図鑑140匹登録報酬",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-wood-table",
+      "status": "verified",
+      "output_item_id": "item-wood-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        }
+      ],
+      "unlock": "日替わりショップ・水面のキラキラ",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-counter",
+      "status": "verified",
+      "output_item_id": "item-counter",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        }
+      ],
+      "unlock": "まっさらな街の環境Lv3のショップ",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-stone-table",
+      "status": "verified",
+      "output_item_id": "item-stone-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-stone",
+          "quantity": 3
+        }
+      ],
+      "unlock": "日替わりショップ・水面のキラキラ",
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-luxury-table",
+      "status": "verified",
+      "output_item_id": "item-luxury-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-limestone",
+          "quantity": 4
+        },
+        {
+          "item_id": "mat-gold",
+          "quantity": 2
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-office-table",
+      "status": "verified",
+      "output_item_id": "item-office-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-glass",
+          "quantity": 2
+        },
+        {
+          "item_id": "mat-metal",
+          "quantity": 2
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-straw-stool",
+      "status": "verified",
+      "output_item_id": "item-straw-stool",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-leaf",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-cushion",
+      "status": "verified",
+      "output_item_id": "item-cushion",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-twine",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-fluff",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-ball-chest",
+      "status": "verified",
+      "output_item_id": "item-ball-chest",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-iron",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-plain-closet",
+      "status": "verified",
+      "output_item_id": "item-plain-closet",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 2
+        },
+        {
+          "item_id": "mat-twine",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-office-locker",
+      "status": "verified",
+      "output_item_id": "item-office-locker",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 2
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://oshikatsu-techo.com/games/pokemon/works/pokopia/craft-recipes",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-wall-table",
+      "status": "verified",
+      "output_item_id": "item-wall-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-iron",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-center-counter",
+      "status": "verified",
+      "output_item_id": "item-center-counter",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-kitchen-table",
+      "status": "verified",
+      "output_item_id": "item-kitchen-table",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-metal",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-push-cart",
+      "status": "verified",
+      "output_item_id": "item-push-cart",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-gold",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-exhibition-stand",
+      "status": "verified",
+      "output_item_id": "item-exhibition-stand",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-stone",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-plain-stand",
+      "status": "verified",
+      "output_item_id": "item-plain-stand",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 2
+        },
+        {
+          "item_id": "mat-twine",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-iron-stand",
+      "status": "verified",
+      "output_item_id": "item-iron-stand",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-iron",
+          "quantity": 2
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
+    },
+    {
+      "id": "recipe-plain-stool",
+      "status": "verified",
+      "output_item_id": "item-plain-stool",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-lumber",
+          "quantity": 1
+        },
+        {
+          "item_id": "mat-twine",
+          "quantity": 1
+        }
+      ],
+      "unlock": null,
+      "sources": [
+        "https://game8.jp/pocoapokemon/771008",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+        "https://gamewith.jp/pocoapokemon/545849"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料の名称・レシピ素材と数量を照合。実機・完成数・版は未確認。"
     }
   ]
 }
