@@ -1,5 +1,55 @@
 {
   "schema_version": 1,
-  "items": [],
-  "recipes": []
+  "items": [
+    {
+      "id": "mat-log",
+      "status": "verified",
+      "name_ja": "ちいさなまるた",
+      "name_en": "Small log",
+      "category": "material",
+      "sources": [
+        "https://gamewith.jp/pocoapokemon/547143",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+    },
+    {
+      "id": "item-log-chair",
+      "status": "verified",
+      "name_ja": "まるたのイス",
+      "name_en": "Log chair",
+      "category": "furniture",
+      "sources": [
+        "https://gamewith.jp/pocoapokemon/547143",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe-log-chair",
+      "status": "verified",
+      "output_item_id": "item-log-chair",
+      "output_quantity": null,
+      "ingredients": [
+        {
+          "item_id": "mat-log",
+          "quantity": 1
+        }
+      ],
+      "unlock": "ストーリーでクラフト台解放時",
+      "sources": [
+        "https://gamewith.jp/pocoapokemon/547143",
+        "https://www.serebii.net/pokemonpokopia/crafting.shtml"
+      ],
+      "version": null,
+      "dlc": null,
+      "verification_note": "2026-12-12 日英攻略資料で名称・素材・必要数を照合。実機未検証。完成数・版は未確認。"
+    }
+  ]
 }
